@@ -1,0 +1,111 @@
+/* General Styles */
+body {
+  background-color: black;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #222;
+  padding: 15px 30px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.list li a {
+  color: orangered;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.list li a:hover {
+  color: white;
+}
+
+/* Intro Section */
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 60px 40px;
+  flex-wrap: wrap;
+}
+
+.intro img {
+  width: 400px;
+  height: 400px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.introtext {
+  max-width: 600px;
+}
+
+.introtext h1 {
+  margin-bottom: 10px;
+}
+
+.introtext h2 {
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.para {
+  font-size: larger;
+  font-weight: bolder;
+  word-spacing: 5px;
+  letter-spacing: 1px;
+}
+
+/* Social Links */
+.hyperlinks {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.hyperlinks a {
+  color: orangered;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hyperlinks a:hover {
+  color: white;
+}
+
+.btn {
+  background-color: orangered;
+  color: white;
+  height: 30px;
+  width: 200px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Step-by-step Reveal Animation */
+.step {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.step.show {
+  opacity: 1;
+  transform: translateY(0);
+}

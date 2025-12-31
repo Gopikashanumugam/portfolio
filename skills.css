@@ -1,0 +1,51 @@
+/* General Page Styling */
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Section Headings */
+.section-heading {
+  margin-left: 380px;
+  font-size: 20px;
+  margin-top: 80px;
+  display: flex;
+  gap: 440px;
+}
+
+/* Container for Skills and Achievements */
+.column {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+/* Shared Box Styling */
+.box {
+  border: 3px solid white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 500px;
+  min-height: 400px;
+  box-sizing: border-box;
+  background-color: #1a1a1a;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Text inside boxes */
+.box h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}

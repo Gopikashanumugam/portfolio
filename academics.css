@@ -1,0 +1,51 @@
+body{
+    background-color: black;
+}
+.school{
+    display: flex;
+    float: left;
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 5px;
+    color: white;
+    margin-bottom: 40px;
+    
+}
+.textgroup{
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+}
+.line2{
+    padding-left: 150px;
+    word-spacing: 5px;
+    
+}
+.line3{
+    padding-left: 150px;
+    word-spacing:5px ;
+}
+.college{
+    display: flex;
+    padding-top: 50px;
+    margin-left: 50px;
+    border-radius: 5px;
+    color: white;
+    float: left;
+}
+
+.textgroup2{
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+
+}
+line3{
+    padding-left: 150px;
+    word-spacing: 5px;
+    
+}
+.line4{
+    padding-left: 150px;
+    word-spacing:5px ;
+}
